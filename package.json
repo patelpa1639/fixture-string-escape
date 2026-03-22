@@ -1,0 +1,11 @@
+{
+  "name": "fixture-string-escape",
+  "version": "1.0.0",
+  "description": "Test fixture: HTML string escaping with intentional bug",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
